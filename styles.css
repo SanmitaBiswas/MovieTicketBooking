@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #333;
+    overflow: hidden;
+}
+
+.navbar a {
+    float: left;
+    display: block;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    background-color: #757575;
+    color: white;
+}
+
+.content {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+select,input , button {
+    /* font-size: 18px; */
+    padding: 10px;
+    border: 1px solid rgb(145, 145, 145);
+    margin: 10px auto;
+    width: 100%;
+    border-radius: 5px;
+}
+
+button.form{
+    width: 100%;
+}
+
+form {
+    border: 1px solid rgb(145, 145, 145);
+    max-width: 600px;
+    min-width: 400px;
+    margin: 50px auto;
+    padding: 80px;
+    align-items: center;
+    /* padding: 30px auto; */
+    align-content: center;
+}
+
+h2, h1{
+    text-align: center;
+}
